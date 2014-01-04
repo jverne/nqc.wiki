@@ -7,5 +7,6 @@ As a convenience, here are a selection of resources for the RCX programmable bri
 * [brickOS](http://brickos.sourceforge.net/) - brickOS/legOS alternative firmware sources
 * [leJOS](http://www.lejos.org/) - a very nice JVM and alternative firmware for various programmable bricks
 * [pbLua](http://hempeldesigngroup.com/lego/pbLua/) - Lua for (non-RCX) bricks
+* [LEGO MINDSTORMS Internals](http://www.crynwr.com/lego-robotics/)
 
 
