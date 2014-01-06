@@ -3,3 +3,8 @@ This builds for me (with plenty of warnings!) on OpenBSD 5.3 i386. It runs fine 
 Necessary packages:
 -------------------
 * gmake
+
+ToDos
+-----
+-Quiet those warnings with -Wall
+-C++11, if possible
