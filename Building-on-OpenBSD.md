@@ -8,3 +8,4 @@ ToDos
 -----
 * Quiet those warnings with -Wall
 * C++11, if possible
+* Maybe use safer [strlcpy/strlcat](http://www.gratisoft.us/todd/papers/strlcpy.html) functions?
