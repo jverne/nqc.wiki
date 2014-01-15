@@ -9,5 +9,6 @@ As a convenience, here are a selection of resources for the RCX programmable bri
 * [pbLua](http://hempeldesigngroup.com/lego/pbLua/) - Lua for (non-RCX) bricks
 * [LEGO MINDSTORMS Internals](http://www.crynwr.com/lego-robotics/)
 * [pbForth](http://www.hempeldesigngroup.com/lego/pbFORTH) - Forth on the RCX (and others)
+* [RCX Internals](http://www.mralligator.com/rcx/) - the canonical source for RCX internals
 
 
