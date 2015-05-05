@@ -3,3 +3,5 @@ This is the Not Quite C 3.1 r6 distribution lifted directly from http://bricxcc.
 I did this crazy thing to capture my tweaks to get it to continue to build on OS X under C++/Clang and OpenBSD under GCC, which are the platforms I use to host the RCX bricks I have kicking around. It should work with an RCX device talking to any of the common serial towers (including USB).
 
 The original code was under a mixed [Mozilla Public License](https://www.mozilla.org/MPL/) 1.0 license with some specific copyrighted parts, so this is all under that same copyright, updated to [MPL 2.0](https://www.mozilla.org/MPL/2.0/).
+
+Even though this code is open-source, I sent a courtesy email to John Hansen at Brixcc to let him know I did this.
