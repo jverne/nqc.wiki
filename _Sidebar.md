@@ -1,4 +1,4 @@
-## RCX Links
+### RCX Links
 
 * [Mindboards Forum](http://sourceforge.net/apps/phpbb/mindboards/)
 * [Bricx Command Centre](http://bricxcc.sourceforge.net/) - the home of NQC
