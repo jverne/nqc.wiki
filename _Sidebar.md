@@ -1,4 +1,4 @@
-As a convenience, here are a selection of resources for the RCX programmable brick. This is sort of a #futureme posting, as I'm always having to go search for these again and again.
+## RCX Links
 
 * [Mindboards Forum](http://sourceforge.net/apps/phpbb/mindboards/)
 * [Bricx Command Centre](http://bricxcc.sourceforge.net/) - the home of NQC
